@@ -25,8 +25,18 @@ You can now either use a launch template or manually configure your launch param
 
 <img width="957" height="729" alt="image" src="https://github.com/user-attachments/assets/00811053-7d01-4810-8f18-f842cca01b71" />
 
-Next, we have Request Details, which has a default setting or can be configured more precisely such as setting max price, request valid from and until dates and times, and termination of the instances when the request expires, and the ability to link the EC2 instances to one or more classic load balancers or target groups
+Moving on to Request Details, you can either stick with the defaults or dial in specific settings—like setting a max price, choosing start and end times for the request, terminating instances when it expires, and attaching the EC2 instances to Classic Load Balancers or target groups
 
 <img width="935" height="534" alt="image" src="https://github.com/user-attachments/assets/9a616fcb-9f6b-441e-8260-2572c0eea3b1" />
 
 <img width="918" height="480" alt="image" src="https://github.com/user-attachments/assets/66731245-ab93-444e-b122-3584a71f594f" />
+
+Next is Target Capacity, which lets you define the desired size of your Spot Fleet by instance count, vCPUs, or Memory (MiB)—depending on whether your workload prioritizes compute or RAM
+
+For this example, I set the target to 10 vCPUs, enabled Maintain target capacity, and configured the interruption behavior to Terminate (rather than stop or hibernate)—noting there is also an option to rebalance capacity if needed
+
+<img width="891" height="492" alt="image" src="https://github.com/user-attachments/assets/99dd8858-3096-4fc6-86ab-552075d0e7f1" />
+
+<img width="898" height="504" alt="image" src="https://github.com/user-attachments/assets/ac779a7c-5d8f-43ed-b553-41bdd5a50ae9" />
+
+<img width="922" height="408" alt="image" src="https://github.com/user-attachments/assets/c6de0260-cb15-46c7-bd21-f09d564da431" />
