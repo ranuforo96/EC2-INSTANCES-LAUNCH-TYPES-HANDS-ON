@@ -45,8 +45,12 @@ Now, under the Network settings, you can choose to launch in a specific VPC and 
 
 <img width="885" height="424" alt="image" src="https://github.com/user-attachments/assets/1cda994e-7d3c-49a1-9a25-40d46795ede4" />
 
-Then for the Instance type requirements we can configure:
+Then for the Instance type requirements we can choose between:
 
 Instead of manually selecting specific instance types, you specify the attributes you require, and AWS will dynamically choose the optimal instance types for your Spot Fleet request. This approach gives you more flexibility and helps optimize for availability and cost.
 
-For manual selection, you directly pick the exact instance types you need for your workload from a detailed list—like `c5.large` or `c5.xlarge`—instead of letting AWS choose based on attributes. This gives you complete control over your hardware, which is great for specific architectural requirements or benchmarking.
+<img width="882" height="693" alt="image" src="https://github.com/user-attachments/assets/3d1e0c5f-450a-4dfa-a53b-60da8ee6cfcd" />
+
+For manual selection, you directly pick the exact instance types you need for your workload from a detailed list—like `c5.large` or `c4.xlarge` instead of letting AWS choose based on attributes. This gives you complete control over your hardware, which is great for specific architectural requirements or benchmarking.
+
+<img width="883" height="700" alt="image" src="https://github.com/user-attachments/assets/a9a5918e-154e-4489-b69d-c78a45ae9cac" />
