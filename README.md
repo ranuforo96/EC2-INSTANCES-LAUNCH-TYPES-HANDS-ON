@@ -58,3 +58,13 @@ Based on what is specified in the image above will match the compute requirement
 For manual selection, you directly pick the exact instance types you need for your workload from a detailed list—like `c5.large` or `c3.xlarge` instead of letting AWS choose based on attributes. This gives you complete control over your hardware, which is great for specific architectural requirements or benchmarking
 
 <img width="883" height="700" alt="image" src="https://github.com/user-attachments/assets/a9a5918e-154e-4489-b69d-c78a45ae9cac" />
+
+Then, for the Allocation strategy you have three choices:
+
+<img width="880" height="382" alt="image" src="https://github.com/user-attachments/assets/03a6e5ee-9c19-4fb7-80c8-652e22cecf65" />
+
+"Capacity optimized," which is recommended since it launches instances based on the available Spot capacity to minimize interruptions
+
+"Lowest price," which launches instances from the pools with the lowest price at that moment
+
+"Diversified across instance pools," where AWS chooses the number of instance types you want to diversify your fleet across, which helps balance your workload and reduce the risk of interruption
