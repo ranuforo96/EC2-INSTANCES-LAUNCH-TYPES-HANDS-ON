@@ -73,4 +73,7 @@ Then, for the Allocation strategy you have three choices:
 
 <img width="887" height="380" alt="image" src="https://github.com/user-attachments/assets/e5d193c5-7646-4c1b-9915-ec9af1334038" />
 
-Once this is completed you get a summary of your fleet request
+Once this is completed you get a summary of your fleet request before it is launched:
+
+<img width="884" height="264" alt="image" src="https://github.com/user-attachments/assets/1a80a1f6-c5dd-40fc-b525-909dbcc75254" />
+
