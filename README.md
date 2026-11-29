@@ -72,3 +72,5 @@ Then, for the Allocation strategy you have three choices:
 <img width="932" height="802" alt="image" src="https://github.com/user-attachments/assets/5dd3e757-851b-4ac3-b638-738243ef4a51" />
 
 <img width="887" height="380" alt="image" src="https://github.com/user-attachments/assets/e5d193c5-7646-4c1b-9915-ec9af1334038" />
+
+Once this is completed you get a summary of your fleet request
