@@ -68,3 +68,7 @@ Then, for the Allocation strategy you have three choices:
 "Lowest price," which launches instances from the pools with the lowest price at that moment
 
 "Diversified across instance pools," which balances your workload and reduces interruption risks by spreading instances across different pools. This setting is disabled by default unless you choose "Manually select instance types" in the prior step
+
+<img width="932" height="802" alt="image" src="https://github.com/user-attachments/assets/5dd3e757-851b-4ac3-b638-738243ef4a51" />
+
+<img width="887" height="380" alt="image" src="https://github.com/user-attachments/assets/e5d193c5-7646-4c1b-9915-ec9af1334038" />
