@@ -67,4 +67,4 @@ Then, for the Allocation strategy you have three choices:
 
 "Lowest price," which launches instances from the pools with the lowest price at that moment
 
-"Diversified across instance pools," where AWS chooses the number of instance types you want to diversify your fleet across, which helps balance your workload and reduce the risk of interruption
+"Diversified across instance pools," which balances your workload and reduces interruption risks by spreading instances across different pools. This setting is disabled by default unless you choose "Manually select instance types" in the prior step
