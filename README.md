@@ -87,8 +87,16 @@ Select launch instances:
 
 Scroll down on this page until you see "Advanced details" and click the dropdown arrow: 
 
-<img width="956" height="1080" alt="image" src="https://github.com/user-attachments/assets/55dd29c1-7075-47f2-ada1-52aff8b907f2" />
+<img width="517" height="74" alt="image" src="https://github.com/user-attachments/assets/416e7bd4-5b66-4eb6-a980-af34475bac94" />
 
 You will find spot instances under "Purchasing option": 
 
 <img width="511" height="304" alt="image" src="https://github.com/user-attachments/assets/0fac1bcc-ae99-4cd6-8b3a-762d6b4ff299" />
+
+By default the request of the S;ot price is capped at the On-Demand price
+
+<img width="487" height="306" alt="image" src="https://github.com/user-attachments/assets/dc9ba5f1-403b-4016-9877-4d2329f653e4" />
+
+But this can also be customized by selecting "Customize Spot instance options":
+
+<img width="2187" height="448" alt="image" src="https://github.com/user-attachments/assets/1d3c0f96-1b07-4ea8-8f05-1adcefb3581c" />
