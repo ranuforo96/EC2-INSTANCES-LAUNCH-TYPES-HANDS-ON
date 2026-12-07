@@ -77,3 +77,18 @@ Once this is completed you get a summary of your fleet request before it is laun
 
 <img width="884" height="264" alt="image" src="https://github.com/user-attachments/assets/1a80a1f6-c5dd-40fc-b525-909dbcc75254" />
 
+If you want to launch a spot instance directly first toggle back to instances:
+
+<img width="959" height="1080" alt="image" src="https://github.com/user-attachments/assets/3be566ab-bb10-4891-9bdd-e800a353ba1f" />
+
+Select launch instances:
+
+<img width="956" height="1080" alt="image" src="https://github.com/user-attachments/assets/27fb64c9-bfbd-43f8-8321-da552f6159bc" />
+
+Scroll down on this page until you see "Advanced details" and click the dropdown arrow: 
+
+<img width="956" height="1080" alt="image" src="https://github.com/user-attachments/assets/55dd29c1-7075-47f2-ada1-52aff8b907f2" />
+
+You will find spot instances under "Purchasing option": 
+
+<img width="511" height="304" alt="image" src="https://github.com/user-attachments/assets/0fac1bcc-ae99-4cd6-8b3a-762d6b4ff299" />
