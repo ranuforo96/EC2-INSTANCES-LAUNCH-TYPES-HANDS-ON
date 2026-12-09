@@ -113,3 +113,7 @@ You can then pick your request type. The default is a one-time request, which au
 
 <img width="912" height="429" alt="image" src="https://github.com/user-attachments/assets/76675658-e85b-4774-850c-a116d6d28885" />
 
+Moving on from Spot instances, we also have Reserved instances, which can be accessed in the left navigation pane and then click Purchase Reserved Instances:
+
+<img width="939" height="1056" alt="image" src="https://github.com/user-attachments/assets/8b6fa61c-6171-4d30-8d0b-6bfc50230f51" />
+
