@@ -93,10 +93,20 @@ You will find spot instances under "Purchasing option":
 
 <img width="511" height="304" alt="image" src="https://github.com/user-attachments/assets/0fac1bcc-ae99-4cd6-8b3a-762d6b4ff299" />
 
-By default the request of the S;ot price is capped at the On-Demand price
+By default, the request for the Spot price is capped at the On-Demand price
 
 <img width="487" height="306" alt="image" src="https://github.com/user-attachments/assets/dc9ba5f1-403b-4016-9877-4d2329f653e4" />
 
 But this can also be customized by selecting "Customize Spot instance options":
 
 <img width="2187" height="448" alt="image" src="https://github.com/user-attachments/assets/1d3c0f96-1b07-4ea8-8f05-1adcefb3581c" />
+
+The customize option allows you to establish a maximum price per instance per hour:
+
+<img width="937" height="271" alt="image" src="https://github.com/user-attachments/assets/90032f43-3564-4487-8bde-48350850386c" />
+
+You can then pick your request type. The default is a one-time request, which automatically terminates the instance upon reclamation (the only allowed interruption behavior here). If you choose a persistent request instead, the instance will continue to return whenever price conditions are met. Persistent requests require setting a validity period either until a specific date or with no expiry along with an interruption behavior of stop or hibernate if the price rises above your max price
+
+<img width="925" height="279" alt="image" src="https://github.com/user-attachments/assets/cb422e14-1e1d-46b4-b2d5-ae632d6090a5" />
+
+<img width="912" height="429" alt="image" src="https://github.com/user-attachments/assets/76675658-e85b-4774-850c-a116d6d28885" />
