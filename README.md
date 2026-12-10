@@ -125,6 +125,6 @@ Reserved Instances (RIs) give you a discounted hourly rate on Amazon EC2 in exch
 
 Select your desired instance type and click Search to view available offerings by term, offering class, and payment option. Specify the quantity and click Add to cart to complete the Reserved Instance purchase
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/83db2c6a-2526-4c5b-9bda-fe9fd23f5a83" />
+<img width="1310" height="736" alt="image" src="https://github.com/user-attachments/assets/177266b9-534a-4dc7-a120-e62403857bd2" />
 
 <img width="1408" height="728" alt="image" src="https://github.com/user-attachments/assets/41cdda0a-fd1d-4046-b083-77d54e23e3a9" />
