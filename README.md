@@ -156,3 +156,7 @@ Lastly we have Capacity Reservations. Capacity Reservations ensure that compute 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c34abbc8-4e48-4947-9328-198dc2926a28" />
 
 <img width="958" height="926" alt="image" src="https://github.com/user-attachments/assets/5a290878-0e67-49cd-bee4-8b85e514c7da" />
+
+Then you can also choose how the reservation ends. This can be done manually or at a specific time.
+
+<img width="1593" height="773" alt="image" src="https://github.com/user-attachments/assets/8247ee4d-f6a7-4135-bc45-8ca74cc33d74" />
