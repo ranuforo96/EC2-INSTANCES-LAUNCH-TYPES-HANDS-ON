@@ -137,8 +137,17 @@ Select your desired instance type and click Search to view available offerings b
 
 <img width="1625" height="814" alt="image" src="https://github.com/user-attachments/assets/4e2ad08a-6785-4dff-b2f9-45c2de480ccf" />
 
-Next we also have the Savings Plans.
-
-Savings Plans are a flexible pricing model offering lower rates on EC2, Fargate, and Lambda usage. In exchange for committing to a consistent amount of usage per hour for a one or three-year term, you receive automatic discounts without needing to modify your specific configurations
+Next we also have the Savings Plans. Savings Plans are a flexible pricing model offering lower rates on EC2, Fargate, and Lambda usage. In exchange for committing to a consistent amount of usage per hour for a one or three-year term, you receive automatic discounts without needing to modify your specific configurations
 
 There are two main types: Compute Savings Plans, which cover various compute services for maximum flexibility, and EC2 Instance Savings Plans, which offer deeper discounts tied to specific instance families
+
+<img width="1920" height="919" alt="image" src="https://github.com/user-attachments/assets/d21c4195-0211-4ac1-9990-5501fc6ad1cc" />
+
+We also have Dedicated Hosts. Dedicated Hosts give you a physical server fully dedicated to your use, offering unique visibility and control over hardware. This is ideal for meeting strict compliance requirements or utilizing existing per-socket software licenses
+
+The main trade-off is higher costs and the operational overhead of managing physical server placement
+
+If you want to set up a Dedicated Host straight from this screen, start by clicking Allocate Dedicated Host. From there, you'll name it, pick an instance family like c5, and select an Availability Zone. That c5 host can then support multiple instance types—just adjust the remaining settings as you go and click Allocate to finish
+
+<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6a2d4c74-01e9-4a5e-9dcd-2fe501f7f9ed" />
+
