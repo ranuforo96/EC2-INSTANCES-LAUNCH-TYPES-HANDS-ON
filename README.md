@@ -136,3 +136,9 @@ Select your desired instance type and click Search to view available offerings b
 <img width="1553" height="794" alt="image" src="https://github.com/user-attachments/assets/def779a9-1d5b-4e1e-a6f5-44ebd732d910" />
 
 <img width="1625" height="814" alt="image" src="https://github.com/user-attachments/assets/4e2ad08a-6785-4dff-b2f9-45c2de480ccf" />
+
+Next we also have the Savings Plans.
+
+Savings Plans are a flexible pricing model offering lower rates on EC2, Fargate, and Lambda usage. In exchange for committing to a consistent amount of usage per hour for a one or three-year term, you receive automatic discounts without needing to modify your specific configurations
+
+There are two main types: Compute Savings Plans, which cover various compute services for maximum flexibility, and EC2 Instance Savings Plans, which offer deeper discounts tied to specific instance families
