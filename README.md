@@ -151,3 +151,5 @@ If you want to set up a Dedicated Host straight from this screen, start by click
 
 <img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/6a2d4c74-01e9-4a5e-9dcd-2fe501f7f9ed" />
 
+Lastly we have Capacity Reservations. Capacity Reservations ensure that compute capacity is guaranteed when you need to launch EC2 instances. For example, you can reserve four m5.2xlarge instances in ue-east-1a so they are always available to you. You can choose whether the reservation ends manually or at a scheduled time. While this guarantees availability, you are billed for the reserved capacity whether you launch instances into it or not
+
