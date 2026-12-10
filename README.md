@@ -132,3 +132,7 @@ Select your desired instance type and click Search to view available offerings b
 <img width="1310" height="736" alt="image" src="https://github.com/user-attachments/assets/177266b9-534a-4dc7-a120-e62403857bd2" />
 
 <img width="1408" height="728" alt="image" src="https://github.com/user-attachments/assets/41cdda0a-fd1d-4046-b083-77d54e23e3a9" />
+
+<img width="1553" height="794" alt="image" src="https://github.com/user-attachments/assets/def779a9-1d5b-4e1e-a6f5-44ebd732d910" />
+
+<img width="1625" height="814" alt="image" src="https://github.com/user-attachments/assets/4e2ad08a-6785-4dff-b2f9-45c2de480ccf" />
