@@ -117,3 +117,14 @@ Moving on from Spot instances, we also have Reserved instances, which can be acc
 
 <img width="939" height="1056" alt="image" src="https://github.com/user-attachments/assets/8b6fa61c-6171-4d30-8d0b-6bfc50230f51" />
 
+Reserved Instances (RIs) give you a discounted hourly rate on Amazon EC2 in exchange for committing to use specific instance attributes for a 1 or 3 year term. They are a billing discount (not separate virtual machines) that automatically applies to matching running instances
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/86f5245d-46eb-4c3f-9eed-df004c72bbdc" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/bdaa2394-86b0-4de1-ae77-952ac6eba0f3" />
+
+Select your desired instance type and click Search to view available offerings by term, offering class, and payment option. Specify the quantity and click Add to cart to complete the Reserved Instance purchase
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/83db2c6a-2526-4c5b-9bda-fe9fd23f5a83" />
+
+<img width="1408" height="728" alt="image" src="https://github.com/user-attachments/assets/41cdda0a-fd1d-4046-b083-77d54e23e3a9" />
